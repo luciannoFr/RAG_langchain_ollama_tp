@@ -1,0 +1,3 @@
+
+La Inteligencia Artificial (IA) es una disciplina de la informática que busca crear sistemas capaces de realizar tareas que normalmente requieren inteligencia humana. Incluye áreas como el aprendizaje automático, procesamiento de lenguaje natural y visión por computadora. El avance de la IA ha permitido desarrollos en medicina, agricultura, industria y más. Su impacto seguirá creciendo en el futuro.
+En el campo de la agricultura, la IA se aplica para predecir rendimientos de cultivos, detectar enfermedades y optimizar el uso del agua. Por ejemplo, los sensores y drones recopilan datos que luego son analizados por modelos de machine learning para tomar mejores decisiones.
